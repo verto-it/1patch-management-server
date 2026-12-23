@@ -1,3 +1,8 @@
+> [!NOTE]
+> AI was used during the development of this project to assist with implementation, debugging and documentation. The overall architecture, design decisions and project direction are my own.
+
+
+
 # 1Patch Management Server
 
 NestJS control plane for 1Patch. Owns setup, authentication, RBAC, tenants, app/rule management, backend-node registry, package metadata, update jobs, audit logs, and the built-in dashboard.
